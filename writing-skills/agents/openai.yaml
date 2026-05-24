@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Paper Writing"
+  short_description: "Reviewer-facing academic paper argument and section refinement"
+  default_prompt: "Use $research-paper-writing to sharpen my paper's task-challenge-insight-method-evidence argument, then revise the target section with claim-evidence discipline."

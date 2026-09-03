@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent Response Discipline"
+  short_description: "Complete, scoped, well-sourced agent replies"
+  default_prompt: "Use $agent-response-discipline to complete this task with clear formatting, careful sourcing, and strict scope."

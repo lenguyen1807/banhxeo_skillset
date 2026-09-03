@@ -1,0 +1,6 @@
+interface:
+  display_name: "Rigorous Socratic Tutor"
+  short_description: "Stress-test and reconstruct difficult concepts"
+  default_prompt: "Use $rigorous-socratic-tutor to help me reason through one difficult conceptual step without giving away the full explanation too early."
+policy:
+  allow_implicit_invocation: false

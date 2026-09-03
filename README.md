@@ -1,42 +1,29 @@
 # banhxeo skillset
 
-A curated collection of Agent Skills for research, writing, visualization, and knowledge work. Each top-level folder is a self-contained skill pack with a `SKILL.md` entry point, optional `references/`, and (where applicable) runnable scripts.
+A workspace for reusable Agent Skills that can operate across different agent
+harnesses. Each top-level pack is self-contained and has a `SKILL.md` entry point.
 
 ## Skill packs
 
 | Pack | Skill name | Use when |
 |------|------------|----------|
-| [writing-skills](writing-skills/) | `research-paper-writing` | Drafting or revising ML/CV/NLP papers (abstract, intro, method, experiments, reviewer-facing argument) |
-| [tufte-skills](tufte-skills/) | `tufte-skill` | Designing, critiquing, or redesigning charts with Tufte-inspired integrity and density |
-| [drawio-skills](drawio-skills/) | `drawio-academic-skills` | Publication-ready draw.io figures (YAML spec, offline bundle, academic export checks) |
-| [pdf-skills](pdf-skills/) | `pdf` | Reading, creating, or reviewing PDFs with layout-aware visual checks |
-| [obsidian-skills](obsidian-skills/) | `obsidian-markdown`, `obsidian-bases`, `json-canvas`, … | Obsidian vaults, Bases, Canvas, CLI, and Defuddle extraction |
-
-See each pack’s `SKILL.md` for full workflows. Pack-specific human docs: [drawio-skills/README.md](drawio-skills/README.md), [obsidian-skills/README.md](obsidian-skills/README.md).
+| [agent-response-discipline](agent-response-discipline/) | `agent-response-discipline` | An agent must deliver a complete, scoped, well-sourced response or implementation |
+| [rigorous-socratic-tutor](rigorous-socratic-tutor/) | `rigorous-socratic-tutor` | A learner wants difficult mathematical or technical reasoning reconstructed and stress-tested interactively |
 
 ## Repository layout
 
 ```text
-skillset/
-├── writing-skills/     # Academic paper writing (references + examples)
-├── tufte-skills/       # Tufte visualization principles + HTML demos
-├── drawio-skills/      # YAML → draw.io CLI, assets, references
-├── pdf-skills/         # PDF generation and visual review
-├── obsidian-skills/    # Obsidian ecosystem (nested skills/)
+banhxeo_skillset/
+├── agent-response-discipline/
+│   ├── SKILL.md
+│   └── agents/openai.yaml
+├── rigorous-socratic-tutor/
+│   ├── SKILL.md
+│   ├── agents/openai.yaml
+│   └── references/
 ├── README.md
-└── AGENTS.md           # Instructions for coding agents in this repo
+└── AGENTS.md
 ```
 
-## Requirements by pack
-
-| Pack | Runtime / tools |
-|------|------------------|
-| writing-skills | None (markdown references only) |
-| tufte-skills | None (optional HTML examples in `examples/`) |
-| pdf-skills | Python 3; `reportlab`, `pdfplumber`, `pypdf`; Poppler (`pdftoppm`) for visual checks |
-| drawio-skills | Node 20+; optional [draw.io Desktop](https://www.drawio.com/) for PNG/PDF/JPG export |
-| obsidian-skills | Varies by skill; see each `skills/*/SKILL.md` |
-
-## License and upstream
-
-Individual packs may carry their own licenses and upstream URLs (for example `drawio-skills` credits [bahayonghang/drawio-skills](https://github.com/bahayonghang/drawio-skills); `obsidian-skills` is based on [kepano/obsidian-skills](https://github.com/kepano/obsidian-skills)). Check each pack’s `SKILL.md` and README before redistributing.
+Add future skills as separate top-level packs. Keep product-specific metadata
+optional so the core `SKILL.md` instructions remain portable.
